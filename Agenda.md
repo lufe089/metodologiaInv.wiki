@@ -8,8 +8,11 @@
              * https://minciencias.gov.co/convocatorias/plan-convocatorias-asctei-2021-2022/convocatoria-para-la-innovacion-y-transferencia
 * Presentación de los profesores de la facultad
 * Ejercicio de escritura
-** Tarea **
+
+**Tarea**
 * Identificacion Temas
+* Evaluación de temas
+* Ver como entrenar a tu dragón 1. 
 
 # Sesión 1
 * Presentación de la profesora y de los participantes

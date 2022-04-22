@@ -10,3 +10,6 @@
 * Primera entrega anteproyecto y presentación --> 20%
 * Segunda entrega anteproyecto y presentación --> 20%
 * Entrega y sustentación final --> 30%
+
+## Lista de chequeo
+[Lista de revisión de errores frecuentes ](https://docs.google.com/spreadsheets/d/1JpV9QUCJUv9NQV0cstqMN-yOy-hVyO1W/edit?usp=sharing&ouid=107563034450841948248&rtpof=true&sd=true)

@@ -13,3 +13,4 @@
 
 ## Lista de chequeo
 [Lista de revisión de errores frecuentes ](https://docs.google.com/spreadsheets/d/1JpV9QUCJUv9NQV0cstqMN-yOy-hVyO1W/edit?usp=sharing&ouid=107563034450841948248&rtpof=true&sd=true)
+[Plantilla Latex](https://github.com/lufe089/metodologiaInv/tree/main/MaterialApoyo/Guias)

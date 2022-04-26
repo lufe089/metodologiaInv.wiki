@@ -1,9 +1,29 @@
-### Sesión 3 - Identificación de problemas
+### Sesión 8 - Estado del arte y marco teórico
+
+### Sesión 7 - Centro de emprendimiento javeriano & Objetivos, alcances y justificación
+**Tarea**
+* Mejora anteproyecto para incluir: planteamiento del problema, objetivos, justificación y alcance
+* Ver: curso online presentaciones exitosas https://centrodeescriturajaveriano.thinkific.com/courses/oralidad-academica
+
+*****
+### Sesión 6 - Latex
+**Tarea**
+* Escritura planteamiento del problema de preferencia en Latex
+
+### Sesión 5 - Centro de escritura - recursos para citar y evitar plagio & Planteamiento del problema
+
+*****
+### Sesión 4 - Identificación de problemas
 * Ejemplos de proyectos desarrollados - a nivel de profundización
 * Del tema al problema - elementos de un problema de investigación. 
+* Ejercicio sintésis que explique serie favorita- Revisión temas de interés
+
+### Sesión 3 - Biblioteca - Capacitación en búsqueda de información y presentación de profesores
 
 
-### Sesión 2 - Servicios biblioteca e identificación de temas
+
+*****
+### Sesión 1b - Identificación de temas
 * Presentación de los servicios de la biblioteca 
 * El tema de investigación:  
   * ¿Dónde encontrar fuente de inspiración?
@@ -19,7 +39,7 @@
 * [Identificacion y evaluación temas](https://github.com/lufe089/metodologiaInv/tree/main/Talleres/1.%20Taller%20-%20Identificación%20de%20temas)
 * Ver como entrenar a tu dragón 1, a los ojos de ¿qué hace Hippo como proceso investigativo para aprender a descubrir a los dragones?
 
-### Sesión 1
+### Sesión 1a
 * Presentación de la profesora y de los participantes
 * Presentación de los objetivos del curso y del esquema de evaluación
 * Presentación del centro de escritura Javeriano y de sus servicios

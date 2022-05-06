@@ -1,8 +1,18 @@
-### Sesión 9 [4h]
+### Sesión 11 [2h] Elaboración de presentación  y Asesorías individuales
+
+### Sesión 10 [2h] Elaboración de presentación  y Asesorías individuales
+
+**Tarea:** 
+* Preparar presentación de cinco minutos respecto al marco teórico y los antecedentes del problema de investigación a abordar. 
+* Entregar para el miércoles 11 de mayo documento que contenga: marco teórico del problema de investigación a abordar
+
+
+### Sesión 9 [4h] - Presentaciones exitosas & Asesorías individuales
 * Presentación sobre tips para hacer presentaciones exitosas
 * Explicación de tips para usar powerpoint - vista de moderador, patrón de diapositivas, intervalos de tiempo
+* Asesorías individuales
 
-**Tarea:** Preparar presenación de 3 minutos sobre su problema de investigación
+**Tarea:** Preparar presentación de 3 minutos sobre su problema de investigación
 
 ### Sesión 8 - Estado del arte y marco teórico
 Aquí esta el tablero de Miro que explica los conceptos: https://miro.com/app/board/uXjVO6vlX3w=/?share_link_id=551225416917

@@ -1,10 +1,22 @@
-### Sesión 11 [2h] Elaboración de presentación  y Asesorías individuales
+### Sesión 13 [2h] Junio 3 - Presentación 3 - final ( 7 minutos)
+ > Entrega final - anteproyecto. 
+ > Presentación de siete minutos
 
-### Sesión 10 [2h] Elaboración de presentación  y Asesorías individuales
+### Sesión 12 [2h] Mayo 20 - Presentación 2 - Problema + objetivos + justificación + marco teórico y antecedentes
+**Tarea:** 
+ > Entrega 2 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
+ > Presentación de cinco minutos
+
+### Sesión 11 [2h] Mayo 13 - Metodología - recursos - cronograma & Asesorías individuales
+**Tarea:**
+> Entrega 1 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
+
+### Sesión 10 [2h] - Mayo 6 - 2022 - Elaboración de presentación  y Asesorías individuales
 
 **Tarea:** 
 * Preparar presentación de cinco minutos respecto al marco teórico y los antecedentes del problema de investigación a abordar. 
 * Entregar para el miércoles 11 de mayo documento que contenga: marco teórico del problema de investigación a abordar
+* Contactar posible director
 
 
 ### Sesión 9 [4h] - Presentaciones exitosas & Asesorías individuales

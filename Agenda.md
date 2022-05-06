@@ -1,4 +1,11 @@
+### Sesión 9 [4h]
+* Presentación sobre tips para hacer presentaciones exitosas
+* Explicación de tips para usar powerpoint - vista de moderador, patrón de diapositivas, intervalos de tiempo
+
+**Tarea:** Preparar presenación de 3 minutos sobre su problema de investigación
+
 ### Sesión 8 - Estado del arte y marco teórico
+Aquí esta el tablero de Miro que explica los conceptos: https://miro.com/app/board/uXjVO6vlX3w=/?share_link_id=551225416917
 
 ### Sesión 7 - Centro de emprendimiento javeriano & Objetivos, alcances y justificación
 **Tarea**

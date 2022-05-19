@@ -2,13 +2,20 @@
  > Entrega final - anteproyecto. 
  > Presentación de siete minutos
 
-### Sesión 12 [2h] Mayo 20 - Presentación 2 - Problema + objetivos + justificación + marco teórico y antecedentes
-**Tarea:** 
- > Entrega 2 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
- > Presentación de cinco minutos
+### Sesión 13[2] Mayo 27 Presentación 2 - Problema + objetivos + justificación + marco teórico y antecedentes
 
-### Sesión 11 [2h] Mayo 13 - Metodología - recursos - cronograma & Asesorías individuales
-**Tarea:**
+**Tarea para la siguiente clase:**
+ > Entrega 3 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
+ > Preparación presentación
+
+
+### Sesión 12 [2h] Mayo 20 - Metodología - recursos - cronograma  & Asesorías
+**Tarea para la siguiente clase:**
+ > Entrega 2 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
+ > Preparación presentación 
+
+### Sesión 11 [2h] Mayo 13 - Asesorías individuales
+**Tarea para la siguiente clase:**
 > Entrega 1 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
 
 ### Sesión 10 [2h] - Mayo 6 - 2022 - Elaboración de presentación  y Asesorías individuales

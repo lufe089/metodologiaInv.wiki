@@ -12,7 +12,7 @@
 ### Sesión 12 [2h] Mayo 20 - Metodología - recursos - cronograma  & Asesorías
 **Tarea para la siguiente clase:**
 > Entrega 1 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
- > Preparación presentación 
+ > Preparación presentación  de 7 minutos sobre el anteproyecto
 
 ### Sesión 11 [2h] Mayo 13 - Asesorías individuales
 **Tarea para la siguiente clase:**

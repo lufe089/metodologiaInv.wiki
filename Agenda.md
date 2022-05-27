@@ -5,7 +5,7 @@
 ### Sesión 13[2] Mayo 27 Presentación 2 - Problema + objetivos + justificación + marco teórico y antecedentes
 
 **Tarea para la siguiente clase:**
- > Entrega 2 - anteproyecto. **Documento hasta antecedentes en el formato correcto**. 
+ > Entrega 2 - anteproyecto. **Documento hasta cronograma en el formato correcto**. 
  > Preparación presentación
 
 

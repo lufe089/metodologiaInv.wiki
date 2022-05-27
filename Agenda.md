@@ -1,4 +1,4 @@
-### Sesión 13 [2h] Junio 3 - Presentación 3 - final ( 7 minutos)
+### Sesión 13 [2h] Junio 20 - Presentación 3 - final ( 7 minutos) : 
  > Entrega final - anteproyecto. 
  > Presentación de siete minutos
 

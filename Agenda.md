@@ -1,6 +1,6 @@
 ## Entrega de documento de anteproyecto completeo Junio 21 - 11 y 55 pm vía brightspace 
 
-### Sesión 15 [2h] Junio 20 - Presentación 3 - final ( 7 minutos)  - 5:30 pm 
+### Sesión 15 [2h] Junio 21 - Presentación 3 - final ( 7 minutos)  - 5:30 pm 
  > Presentación de siete minutos
 
 ### Sesión 14[2] Junio 3 Asesorías sobre metodología

@@ -1,11 +1,13 @@
 # Como entrenar a tu dragón
+[Illustrative guide to a Ph.D](https://9gag.com/gag/31779)
+
 > **Investigación básica**: “Una investigación original cuya finalidad sea el progreso del conocimiento científico, sin tener objetivos comerciales específicos, pudiéndose situar en temáticas de interés actual o potencial del sector productivo” (Cegarra Sánchez
-2012, p. 42).
+2012, p. 42). >En esta etapa, no se obtienen como resultados el desarrollo de prototipos, sin embargo, dentro de las actividades que componen la investigación científica podría desarrollarse prototipos para validar una hipótesis, pero en ambientes no relevantes
+
 
 > **Investigación aplicada:**"La investigación aplicada se emprende
 para determinar los posibles usos de los resultados de la investigación básica, o para determinar nuevos métodos o formas de alcanzar objetivos específicos predeterminados"
 
->En esta etapa, no se obtienen como resultados el desarrollo de prototipos, sin embargo, dentro de las actividades que componen la investigación científica podría desarrollarse prototipos para validar una hipótesis, pero en ambientes no relevantes
 
 ## CASO 1- Investigación básica- los dragones son agresivos y peligrosos para los humanos. Es deber de los humanos cazar dragones
 * Conocimiento inicial: 

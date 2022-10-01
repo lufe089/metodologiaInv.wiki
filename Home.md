@@ -23,4 +23,7 @@
 [Plantilla Latex](https://github.com/lufe089/metodologiaInv/tree/main/MaterialApoyo/Guias)
 
 # Tablero de Miro
+[Latex] https://miro.com/app/board/uXjVO-MtgYM=/?share_link_id=826600702272
+
+
 [Anteproyecto y antecedentes](https://miro.com/app/board/uXjVO6vlX3w=/?share_link_id=289668818806)

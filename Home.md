@@ -1,7 +1,7 @@
 
 
 ## Grabaciones de clase
-* [Grabaciones de clase](https://ujaverianacali.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx#folderID=%2247c9c38d-af4c-4684-ac82-af0b01589a8f%22)
+* [Grabaciones de clase](https://ujaverianacali.hosted.panopto.com/Panopto/Pages/Sessions/List.aspx?folderID=47c9c38d-af4c-4684-ac82-af0b01589a8f)
 
 ## Porcentajes
 * Talleres y actividades --> 20%
